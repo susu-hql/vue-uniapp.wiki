@@ -5,5 +5,8 @@
 
 
 ## 音频播放控件(le-audio)
+![image](https://github.com/user-attachments/assets/84eb76b9-d350-4598-8c9d-a3669e75205e)
+
+
 ## 上传组件（图片）（uni.chooseImage)
 ## 上传组件（多媒体）(Lsj-upload)
